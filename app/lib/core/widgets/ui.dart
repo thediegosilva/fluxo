@@ -359,7 +359,7 @@ class BrandMark extends StatelessWidget {
   );
 }
 
-/// Nome da marca: "Agenda" + "í" laranja em degradê.
+/// Nome da marca: "Flux" + "o" laranja em degradê.
 class BrandWordmark extends StatelessWidget {
   const BrandWordmark({super.key, this.fontSize = 40});
 
@@ -384,8 +384,8 @@ class BrandWordmark extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.baseline,
       textBaseline: TextBaseline.alphabetic,
       children: [
-        Text('Agenda', style: style),
-        GradientText('í', style: style),
+        Text('Flux', style: style),
+        GradientText('o', style: style),
       ],
     );
   }

@@ -15,7 +15,7 @@ async function bootstrap() {
   );
 
   const swagger = new DocumentBuilder()
-    .setTitle('AgendaÍ API')
+    .setTitle('Fluxo API')
     .setDescription('API de agendamento para pequenos negócios')
     .setVersion('0.1.0')
     .addBearerAuth()

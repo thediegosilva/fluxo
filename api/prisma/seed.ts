@@ -1,5 +1,5 @@
 /**
- * Dados de demonstração do AgendaÍ.
+ * Dados de demonstração do Fluxo.
  *
  *   npx prisma db seed
  *

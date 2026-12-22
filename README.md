@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="docs/cover.jpg" alt="AgendaÍ: agende, organize, atenda melhor" width="100%" />
+<img src="docs/cover.jpg" alt="Fluxo: agende, organize, atenda melhor" width="100%" />
 
 <br />
 <br />
 
-# AgendaÍ
+# Fluxo
 
 **Agendamento online para pequenos negócios de serviço.**
 Barbearias, salões, estúdios de tatuagem, manicures e clínicas: o cliente marca pelo app, o dono gerencia tudo num painel.
@@ -32,7 +32,7 @@ Barbearias, salões, estúdios de tatuagem, manicures e clínicas: o cliente mar
 <br />
 
 <p align="center">
-  <img src="docs/screenshots/vitrine.jpg" alt="Telas do AgendaÍ no celular" width="100%" />
+  <img src="docs/screenshots/vitrine.jpg" alt="Telas do Fluxo no celular" width="100%" />
 </p>
 
 ## ✨ Funcionalidades
